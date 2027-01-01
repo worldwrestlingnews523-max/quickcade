@@ -1,0 +1,21 @@
+{
+  "name": "Racer",
+  "summary": "Weave through traffic. Shave past a car for bonus points.",
+  "title": "Gap Hunter",
+  "tagline": "The closer the pass, the bigger the score.",
+  "orientation": "portrait",
+  "icon": [
+    "...aaaa...",
+    "..aaaaaa..",
+    "i.aawwaa.i",
+    "iaaawwaaai",
+    "iaaawwaaai",
+    "..aiiiia..",
+    "..aiiiia..",
+    "..aaaaaa..",
+    "i.aawwaa.i",
+    "iaaawwaaai",
+    "iaaawwaaai",
+    "..bbaabb.."
+  ]
+}

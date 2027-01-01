@@ -1,0 +1,19 @@
+{
+  "name": "Platformer",
+  "summary": "Run, jump and stomp through levels you draw with text.",
+  "title": "Hop Lantern",
+  "tagline": "Bring the light back, one jump at a time.",
+  "orientation": "landscape",
+  "icon": [
+    "..aaaaaa..",
+    ".aaaaaaaa.",
+    ".aaiaaiaa.",
+    ".aaiaaiaa.",
+    ".aaaaaaaa.",
+    "..aaaaaa..",
+    "..cccccc..",
+    ".cccccccc.",
+    "..aa..aa..",
+    ".aaa..aaa."
+  ]
+}

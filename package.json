@@ -1,0 +1,35 @@
+{
+  "name": "quickcade",
+  "version": "0.1.0",
+  "description": "Make a playable, installable web game in one command. No dependencies, no build step.",
+  "type": "module",
+  "bin": {
+    "quickcade": "bin/quickcade.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "templates"
+  ],
+  "scripts": {
+    "start": "node bin/quickcade.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "game",
+    "gamedev",
+    "generator",
+    "cli",
+    "html5-game",
+    "canvas",
+    "pwa",
+    "arcade",
+    "pixel-art",
+    "starter-kit"
+  ],
+  "author": "Joseph Fernandes",
+  "license": "MIT"
+}

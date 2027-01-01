@@ -1,0 +1,17 @@
+{
+  "name": "Blank canvas",
+  "summary": "A square, some dots and a timer. Start here to invent your own game.",
+  "title": "My Game",
+  "tagline": "Grab every dot before time runs out.",
+  "orientation": "portrait",
+  "icon": [
+    "aaaaaaaa",
+    "aaaaaaaa",
+    "aaiaaiaa",
+    "aaiaaiaa",
+    "aaaaaaaa",
+    "aaaaaaaa",
+    "aaaaaaaa",
+    "aaaaaaaa"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Brick breaker",
+  "summary": "Bat, ball and falling bonuses. Levels are drawn with text.",
+  "title": "Brick Supper",
+  "tagline": "Break everything. Drop nothing.",
+  "orientation": "portrait",
+  "icon": [
+    "bbbb.bbbb",
+    "bbbb.bbbb",
+    ".........",
+    "cc.cccc.c",
+    "cc.cccc.c",
+    ".........",
+    "....ww...",
+    "....ww...",
+    ".........",
+    ".aaaaaaa.",
+    ".aaaaaaa."
+  ]
+}

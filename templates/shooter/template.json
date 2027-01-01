@@ -1,0 +1,19 @@
+{
+  "name": "Space shooter",
+  "summary": "Waves of diving moths, power-ups and a very busy trigger finger.",
+  "title": "Moth Patrol",
+  "tagline": "They only want the lights. Hold the line.",
+  "orientation": "portrait",
+  "icon": [
+    "....aa....",
+    "....aa....",
+    "...aaaa...",
+    "...aiia...",
+    "..aaiiaa..",
+    "c.aaaaaa.c",
+    "caaaaaaaac",
+    "aaaaaaaaaa",
+    "aa.aaaa.aa",
+    "...b..b..."
+  ]
+}
